@@ -7,7 +7,7 @@ def flatten(lists):
     return results
 
 
-print(flatten(n)
+print(flatten(n))
 # Add your function here
 
 
