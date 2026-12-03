@@ -3,7 +3,8 @@ n = [3, 5, 7]
 
 def double_list(x):
     for i in range(0, len(x)):
-        x[i] = x[i] * 2  # Replace each element with its doubled value in place.
+        # Replace each element with its doubled value in place.
+        x[i] = x[i] * 2
     return x
 
 
