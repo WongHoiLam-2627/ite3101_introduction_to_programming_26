@@ -1,7 +1,9 @@
 from random import randint
 from typing import List
 
+
 board = []
+
 
 for x in range(0, 5):
     board.append(["O"] * 5)
@@ -23,8 +25,6 @@ def random_col(board_in: List[List[str]]) -> int:
 ship_row = random_row(board)
 ship_col = random_col(board)
 
-print(ship_row)
-print(ship_col)
 
 # Everything from here on should be in your for loop
 # don't forget to properly indent!
