@@ -1,2 +1,7 @@
 def censor(text, word):
-    return text.replace(word, "*" * len(word))
+    words = text.split()
+    for i in range(len(words)):
+        if words[i] == word:
+            words[i] = "*" * len(word)
+    return " ".join(words)
+
